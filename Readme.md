@@ -6,7 +6,6 @@
 <!-- default badges end -->
 # Reporting for Web Forms - Report Designer with the ASPxFileManager Control in the Open Report Dialog
 
-
 In this example, the Open/Save Report dialog boxes are implemented with the [ASPxFileManager](https://docs.devexpress.com/AspNet/DevExpress.Web.ASPxFileManager) control.
 
 A custom [ASP.NET UserControl](https://learn.microsoft.com/en-us/previous-versions/aspnet/y6wb1a0e(v=vs.100)) implements the **Open/Save** file dialog window. The [ASPxCallback](https://docs.devexpress.com/AspNet/DevExpress.Web.ASPxCallback) control validates the file name that the user enters in the dialog. 
