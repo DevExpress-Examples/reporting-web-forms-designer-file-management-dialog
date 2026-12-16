@@ -212,7 +212,6 @@
   <Target Name="AfterBuild">
   </Target>
   -->
-
   <ItemGroup>
     <Analyzer Include="$(ProgramFiles)\DevExpress 26.2\Components\Offline Packages\devexpress.data\26.2.3\analyzers\dotnet\DevExpress.Generator.dll" Visible="false" Condition="Exists('$(ProgramFiles)\DevExpress 26.2\Components\Offline Packages\devexpress.data\26.2.3\analyzers\dotnet\DevExpress.Generator.dll')" />
   </ItemGroup>
